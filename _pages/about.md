@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-Please visit my new [website](https://sites.google.com/view/hannahbae/).
+Please visit my new [website](https://www.hannah-bae.com/).
 
 <!-- Please visit [https://acsweb.ucsd.edu/~hbae](https://acsweb.ucsd.edu/~hbae) during the 2023-2024 job market. 
 <!-- 
